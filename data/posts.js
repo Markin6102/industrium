@@ -10,6 +10,33 @@
 //
 const POSTS = [
   {
+    slug: "diesel-levels-three-and-four",
+    date: "2026-12-29",
+    title: "Diesel gets two more levels",
+    image: "img/shots/diesel.jpg",
+    summary: "The Diesel Generator now goes up to level 4 and 1,800 kW. The Gasoline Generator steps back and becomes the small one.",
+    text: `
+The Diesel Generator used to stop at level 2. Now it has four levels, like most buildings.
+
+## The new levels
+
+- **Level 3** makes 1,200 kW. It gets four turbos, a second exhaust and a cooling block with three fans.
+- **Level 4** makes 1,800 kW. It gets glowing coils, a control cabin and its own crane.
+
+Pipes and wires stay connected when you upgrade.
+
+## Mind the fuel
+
+A level 4 generator burns 15 diesel every two seconds. One level 2 Oil Separator makes 14, so plan for a second one.
+
+## Gasoline is the small one now
+
+The Gasoline Generator was stronger than diesel at the top level, which made no sense. It now makes 200 kW at level 1 and 600 kW at level 4. If your factory runs on gasoline, check your power after this update.
+
+All the numbers are on the [Buildings page](buildings.html#diesel-generator).
+`,
+  },
+  {
     slug: "seven-new-buildings",
     date: "2026-12-29",
     title: "Seven new buildings",
@@ -36,7 +63,7 @@ The **Workshop** makes tools from iron plates right away. Cookware, windows and 
 
 ## For oil factories
 
-- **Gasoline Generator** burns gasoline and makes a lot of power.
+- **Gasoline Generator** burns gasoline. It is cheaper than a Diesel Generator, but weaker.
 - **Waste Recycler** turns waste back into oil, so you stop paying to get rid of it.
 
 All of them live in a new research branch or next to their neighbours, and every one has four levels. See the numbers on the [Buildings page](buildings.html).
