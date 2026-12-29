@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buildings - Industrium</title>
+<meta name="description" content="Every building in Industrium: recipes, prices, upgrades and what you need to unlock it.">
+<meta property="og:title" content="Every building in Industrium">
+<meta property="og:description" content="Recipes, prices, upgrades and what you need to unlock each one.">
+<meta property="og:image" content="https://markin6102.github.io/industrium/img/share.jpg">
+<meta property="og:url" content="https://markin6102.github.io/industrium/buildings.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top"></header>
+
+<main class="wrap page" id="main">
+  <div id="list">
+    <h1>Buildings</h1>
+    <p class="lead">Find any building and see its recipes, what it needs and how to unlock it. The numbers come straight from the game.</p>
+    <div class="find" role="search">
+      <input id="q" type="text" inputmode="search" autocomplete="off" aria-label="Search buildings and items" placeholder="Building or item, e.g. steel">
+      <button id="clear" type="button" aria-label="Clear search" hidden>×</button>
+    </div>
+    <div class="cats" id="cats" role="group" aria-label="Kind"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="cards" id="cards"></div>
+  </div>
+  <div id="building" hidden></div>
+</main>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="data/game.js"></script>
+<script src="data/texts.js"></script>
+<script src="js/site.js"></script>
+<script src="js/guide.js"></script>
+</body>
+</html>

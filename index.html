@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrium, a factory tycoon on Roblox</title>
+<meta name="description" content="Start with a single coal drill. End up running an industrial empire. Industrium is a factory tycoon on Roblox by Markin6102.">
+<meta property="og:title" content="Industrium, a factory tycoon on Roblox">
+<meta property="og:description" content="Start with a single coal drill. End up running an industrial empire.">
+<meta property="og:image" content="https://markin6102.github.io/industrium/img/share.jpg">
+<meta property="og:url" content="https://markin6102.github.io/industrium/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/hero.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top"></header>
+
+<main id="main">
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="wrap hero-top">
+      <p class="lead">Start with a single coal drill. End up running an industrial empire.</p>
+      <p class="acts">
+        <a class="btn" href="https://www.roblox.com/games/136848864741237/Industrium">Play on Roblox</a>
+        <a class="btn plain" href="buildings.html">See all buildings</a>
+      </p>
+    </div>
+    <h1 class="giant">Industrium</h1>
+    <div class="scene"><img src="img/shots/big-factory.jpg" width="1920" height="1080" alt="A big Industrium factory on green hills: power plants, tanks, pipes and trucks"></div>
+  </section>
+
+  <!-- Конвейер с предметами, собирается сам -->
+  <div class="belt" aria-hidden="true"><div class="belt-run" id="belt"></div></div>
+
+  <!-- Первый завод: цены и числа берутся из игры -->
+  <section class="band">
+    <div class="wrap">
+      <div class="toy-head">
+        <h2>Build your first factory</h2>
+        <p class="lead">A panel for power, a drill for coal, a depot that sells it. Upgrade them and see what happens.</p>
+      </div>
+      <div id="toy"></div>
+    </div>
+  </section>
+
+  <!-- Одна и та же руда -->
+  <section class="band worth">
+    <div class="wrap">
+      <h2>The same ore sells for <span id="ore-from">$18</span> or <span id="ore-to">$205</span></h2>
+      <p class="lead">It depends on how far you take it. Every machine in the chain makes your goods more expensive.</p>
+      <ol id="chain"></ol>
+    </div>
+  </section>
+
+  <!-- Ролик -->
+  <section class="band night" id="trailer">
+    <div class="wrap">
+      <div class="say">
+        <h2>From empty grass to a giant factory</h2>
+        <p class="lead">Twenty-seven seconds, from the first solar panel to a whole industrial city.</p>
+        <a class="btn yellow" href="https://www.roblox.com/games/136848864741237/Industrium">Build your own</a>
+      </div>
+      <video controls playsinline preload="none" poster="video/poster.jpg" src="video/trailer.mp4" aria-label="Industrium trailer"></video>
+    </div>
+  </section>
+
+  <!-- Картинка + рассказ. Чтобы добавить ещё один, скопируй блок article целиком -->
+  <section class="band">
+    <div class="wrap story">
+      <article>
+        <button class="shot" type="button"><img src="img/shots/power-plants.jpg" width="1600" height="900" loading="lazy" alt="Two big power plants with cooling towers at sunset"></button>
+        <div>
+          <h2>The sun goes down, the factory does not</h2>
+          <p>Solar panels stop at night. Wind turbines, batteries and coal plants keep your machines running until morning, if you planned for it.</p>
+        </div>
+      </article>
+      <article>
+        <button class="shot" type="button"><img src="img/shots/truck-depot.jpg" width="1600" height="900" loading="lazy" alt="A Truck Depot with item pipes glowing where goods move"></button>
+        <div>
+          <h2>Your pipes light up</h2>
+          <p>Light runs along every pipe while something flows in it. When a pipe goes dark, you know where to look.</p>
+        </div>
+      </article>
+      <article>
+        <button class="shot" type="button"><img src="img/shots/research.jpg" width="1600" height="834" loading="lazy" alt="The research tree: seven branches around the lab"></button>
+        <div>
+          <h2>Seven branches of research</h2>
+          <p>Research stations make points while you build. Spend them on new buildings, better levels and permanent bonuses, through three ages.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Все здания -->
+  <section class="band all">
+    <div class="wrap">
+      <h2 id="wall-title">Every building, every recipe</h2>
+      <p class="lead">Prices, recipes and upgrades of each one, taken straight from the game. Pick any.</p>
+      <div class="wall" id="wall"></div>
+      <a class="btn" href="buildings.html">Search the buildings</a>
+    </div>
+  </section>
+
+  <!-- Последние записи, сами берутся из data/posts.js -->
+  <section class="band">
+    <div class="wrap">
+      <div class="row"><h2>Devlog</h2><a href="devlog.html">All entries</a></div>
+      <div class="news" id="news"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" id="foot"></footer>
+<dialog id="big"></dialog>
+
+<script src="data/game.js"></script>
+<script src="data/posts.js"></script>
+<script src="js/site.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
