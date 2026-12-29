@@ -49,6 +49,7 @@ button { cursor: pointer; }
 .top .wrap { display: flex; align-items: center; gap: 8px 28px; min-height: 68px; }
 .mark { font: 400 26px/1 var(--display); text-decoration: none; }
 .top nav { display: flex; gap: 4px; margin-left: auto; }
+.top a { white-space: nowrap; }
 .top nav a { padding: 11px 14px; font-weight: 600; text-decoration: none; border-radius: 4px; }
 .top nav a:hover { background: #0000001a; }
 .top nav a[aria-current] { box-shadow: inset 0 -4px 0 var(--ink); border-radius: 0; }
@@ -240,12 +241,14 @@ time { color: var(--muted); font-size: 15px; }
   .line .wire::before { background: repeating-linear-gradient(#ffe04a 0 70px, transparent 70px 96px); }
   .money button { margin-left: 0; }
 }
-@media (max-width: 620px) {
+@media (max-width: 760px) {
   .top { position: static; }
   .top .wrap { flex-wrap: wrap; padding-block: 8px 0; }
   .top .btn { margin-left: auto; min-height: 42px; padding: 4px 14px; }
   .top nav { order: 3; width: 100%; margin: 0 -10px; }
   .top nav a { padding: 9px 10px 12px; }
+}
+@media (max-width: 620px) {
   .hero-top { padding-bottom: 26px; }
   .hero-top .lead { font-size: 23px; }
   .giant { font-size: 16vw; }
